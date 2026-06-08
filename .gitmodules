@@ -1,0 +1,12 @@
+[submodule "phenocam_installation_tool_StartdotSC5"]
+	path = phenocam_installation_tool_StartdotSC5
+	url = https://github.com/icos-etc/phenocam_installation_tool_StartdotSC5.git
+[submodule "phenocam_installation_tool_StardotLive2"]
+	path = phenocam_installation_tool_StardotLive2
+	url = https://github.com/icos-etc/phenocam_installation_tool_StardotLive2.git
+[submodule "python-vegindex"]
+	path = python-vegindex
+	url = https://github.com/icos-etc/python-vegindex.git
+[submodule "phenocamr"]
+	path = phenocamr
+	url = https://github.com/icos-etc/phenocamr.git
