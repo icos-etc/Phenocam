@@ -10,3 +10,6 @@
 [submodule "phenocamr"]
 	path = phenocamr
 	url = https://github.com/icos-etc/phenocamr.git
+[submodule "Phenocam_Plot_TransitionDates.R"]
+	path = Phenocam_Plot_TransitionDates.R
+	url = https://github.com/icos-etc/Phenocam_Plot_TransitionDates.R.git
